@@ -3,8 +3,8 @@
 // Cara mendapatkan: Dashboard Supabase -> Project Settings -> API
 // =========================================================================
 window.APP_CONFIG = {
-  SUPABASE_URL: 'https://gocjnpmuplwcekwoaake.supabase.co',
-  SUPABASE_ANON_KEY: 'sb_publishable_Jcn9h4BsUXtbgyttt9kX6A_YzA_CKmd',
+  SUPABASE_URL: 'https://etbbsphbgghawbmjxapk.supabase.co',
+  SUPABASE_ANON_KEY: 'sb_publishable_QCaT9l2m16sa_n2CKxNzYw_FqXyc3dD',
   STORAGE_BUCKET: 'selfie-absensi',
   FOTO_BUCKET: 'foto-siswa'
 };
